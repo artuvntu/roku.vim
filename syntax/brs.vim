@@ -57,6 +57,15 @@ syn match brsFunctDef /\v\c<end ?sub>/
 syn match brsFunctDef /\v\c<end function>/
 " }}}
 
+" enum declaration {{{
+syn keyword brsEnumDef enum end
+hi def link brsEnumDef Keyword
+syn match brsEnumName /\<enum\s\+\zs\h\w*/
+hi def link brsEnumName Type
+syn match brsEnumMember /^[ \t]\+\zs\h\w*\zee\s*=/
+hi def link brsEnumMember Constant
+" }}}
+
 " misc. reserved keywords {{{
 syn keyword brsReserved
     \ LINE_NUM

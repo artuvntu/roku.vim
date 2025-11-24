@@ -1,6 +1,6 @@
 augroup roku_project_detect
     au!
-    au bufnewfile,bufread manifest,translations.ts,*.brs,*.xml call s:RokuCheck() 
+    au bufnewfile,bufread manifest,translations.ts,*.brs,*.bs,*.xml call s:RokuCheck() 
 augroup END
 
 fun! s:RokuCheck()
